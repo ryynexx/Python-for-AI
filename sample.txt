@@ -1,0 +1,5 @@
+I am a sample file for file reader
+I have no job
+you can delete me
+have a good day
+thank you for having me
