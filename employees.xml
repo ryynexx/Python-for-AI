@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<employees>
+  <employee id="1">
+    <name>Sara</name>
+    <department>AI</department>
+  </employee>
+  <employee id="2">
+    <name>Ahmed</name>
+    <department>IT</department>
+  </employee>
+  <employee id="3">
+    <name>Zain</name>
+    <department>HR</department>
+  </employee>
+</employees>

@@ -1,0 +1,15 @@
+CustomerID,CustomerName,Amount,PurchaseDate,City
+1,Ali,1200,2024-01-05,Lahore
+2,,1500,2024-01-06,karachi
+3,Sara,-500,2024-01-06,ISLAMABAD
+4,John,2000,2024-01-07,lahore
+5,Ayesha,1800,2024/01/08,KARACHI
+6,Ali,1200,2024-01-05,Lahore
+7,Usman,2500,2024-01-09,islamabad
+8,,3000,2024-01-10,Lahore
+9,Hiba,-200,2024-01-11,karachi
+10,David,2200,2024-01-12,KARACHI
+11,Sara,800,2024-01-06,lahore
+12,John,,2024-01-13,ISLAMABAD
+13,Maria,900,2024-01-14,Karachi
+14,Ali,400,2024-01-05,lAhOrE
